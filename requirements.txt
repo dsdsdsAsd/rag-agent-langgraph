@@ -1,0 +1,10 @@
+langchain
+langgraph
+langchain_community
+langchain_ollama
+chromadb
+python-telegram-bot
+pandas
+python-dotenv
+chardet
+unstructured[md]
